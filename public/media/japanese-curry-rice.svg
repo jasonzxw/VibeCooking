@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <defs>
+    <radialGradient id="curBg" cx="26%" cy="22%" r="74%">
+      <stop offset="0%" stop-color="#3A281D"/>
+      <stop offset="56%" stop-color="#1C1714"/>
+      <stop offset="100%" stop-color="#120F0D"/>
+    </radialGradient>
+    <radialGradient id="plateGrad" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#37312C"/>
+      <stop offset="100%" stop-color="#1E1A17"/>
+    </radialGradient>
+    <radialGradient id="currySauce" cx="42%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#B96528"/>
+      <stop offset="55%" stop-color="#7F3F16"/>
+      <stop offset="100%" stop-color="#4A210B"/>
+    </radialGradient>
+    <filter id="curShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="18" dy="26" stdDeviation="24" flood-color="#070504" flood-opacity="0.72"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="900" fill="url(#curBg)"/>
+  <g stroke="#F4EDE4" stroke-opacity="0.035" stroke-width="1.5">
+    <path d="M0 170 Q 480 158 1200 182"/>
+    <path d="M0 430 Q 520 444 1200 420"/>
+    <path d="M0 700 Q 510 688 1200 712"/>
+  </g>
+  <path d="M840 600 L 1220 560 L 1220 920 L 760 920 Z" fill="#2A2420" stroke="#F4EDE4" stroke-opacity="0.07"/>
+  <!-- Vintage brass spoon -->
+  <g opacity="0.9">
+    <ellipse cx="910" cy="360" rx="28" ry="44" transform="rotate(14 910 360)" fill="#8E6C47"/>
+    <path d="M900 400 L 856 690" stroke="#8E6C47" stroke-width="10" stroke-linecap="round"/>
+  </g>
+  <!-- Ceramic curry plate -->
+  <g filter="url(#curShadow)">
+    <ellipse cx="560" cy="462" rx="310" ry="266" fill="url(#plateGrad)" stroke="#F4EDE4" stroke-opacity="0.12" stroke-width="2"/>
+    <ellipse cx="560" cy="462" rx="276" ry="234" fill="#241F1C"/>
+    <!-- Left half: glossy Japanese curry -->
+    <path d="M560 228 A 276 234 0 1 0 560 696 C 598 632, 540 532, 574 452 C 606 378, 534 300, 560 228 Z" fill="url(#currySauce)"/>
+    <!-- Right half: warm steamed short-grain rice -->
+    <path d="M560 228 C 534 300, 606 378, 574 452 C 540 532, 598 632, 560 696 A 276 234 0 0 0 560 228 Z" fill="#EFE7DA"/>
+  </g>
+  <!-- Tender potato, carrot & chicken chunks -->
+  <g>
+    <rect x="372" y="380" width="66" height="50" rx="18" transform="rotate(-14 372 380)" fill="#D9A85B"/>
+    <rect x="448" y="502" width="60" height="46" rx="16" transform="rotate(12 448 502)" fill="#D4A052"/>
+    <rect x="438" y="328" width="44" height="34" rx="12" transform="rotate(22 438 328)" fill="#C9592B"/>
+    <rect x="358" y="492" width="42" height="34" rx="12" transform="rotate(-18 358 492)" fill="#C45326"/>
+    <ellipse cx="468" cy="436" rx="44" ry="28" transform="rotate(-8 468 436)" fill="#9E6234"/>
+  </g>
+  <!-- Subtle parsley / fukujinzuke accent on rice -->
+  <g fill="#7A8B74" opacity="0.85">
+    <circle cx="678" cy="442" r="5"/>
+    <circle cx="694" cy="456" r="4"/>
+    <circle cx="668" cy="466" r="4"/>
+  </g>
+</svg>

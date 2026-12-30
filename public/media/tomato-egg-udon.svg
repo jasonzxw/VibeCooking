@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <defs>
+    <radialGradient id="lamp" cx="28%" cy="22%" r="72%">
+      <stop offset="0%" stop-color="#3E2A1E" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#1E1815" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#120F0D" stop-opacity="1"/>
+    </radialGradient>
+    <radialGradient id="broth" cx="42%" cy="38%" r="58%">
+      <stop offset="0%" stop-color="#D97742" stop-opacity="0.92"/>
+      <stop offset="58%" stop-color="#A64823" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#5E2411" stop-opacity="1"/>
+    </radialGradient>
+    <radialGradient id="bowlRim" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#3D342E"/>
+      <stop offset="100%" stop-color="#1C1815"/>
+    </radialGradient>
+    <linearGradient id="linen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#352E28"/>
+      <stop offset="100%" stop-color="#221D19"/>
+    </linearGradient>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="18" dy="28" stdDeviation="24" flood-color="#070504" flood-opacity="0.72"/>
+    </filter>
+    <filter id="steamBlur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="900" fill="url(#lamp)"/>
+
+  <!-- Subtle wooden grain lines -->
+  <g stroke="#F4EDE4" stroke-opacity="0.035" stroke-width="1.5">
+    <path d="M0 160 Q 420 150 1200 175"/>
+    <path d="M0 320 Q 520 332 1200 308"/>
+    <path d="M0 540 Q 480 526 1200 548"/>
+    <path d="M0 735 Q 600 748 1200 724"/>
+  </g>
+
+  <!-- Folded linen napkin in bottom-left -->
+  <path d="M-20 620 L 295 570 L 390 920 L -20 920 Z" fill="url(#linen)" stroke="#F4EDE4" stroke-opacity="0.07" stroke-width="1.5"/>
+  <path d="M40 650 L 270 612" stroke="#F4EDE4" stroke-opacity="0.06" stroke-width="1.5"/>
+
+  <!-- Wooden chopsticks on right -->
+  <g opacity="0.92">
+    <rect x="875" y="618" width="66" height="18" rx="9" fill="#322A25" stroke="#F4EDE4" stroke-opacity="0.09"/>
+    <path d="M846 215 L 916 742" stroke="#7A5B43" stroke-width="10" stroke-linecap="round"/>
+    <path d="M880 210 L 948 738" stroke="#6B4F39" stroke-width="10" stroke-linecap="round"/>
+  </g>
+
+  <!-- Handmade ceramic bowl -->
+  <g filter="url(#softShadow)">
+    <circle cx="585" cy="465" r="268" fill="url(#bowlRim)" stroke="#F4EDE4" stroke-opacity="0.12" stroke-width="2"/>
+    <circle cx="585" cy="465" r="242" fill="url(#broth)"/>
+  </g>
+
+  <!-- Plump udon noodle curves -->
+  <g stroke="#F1E6D6" stroke-linecap="round" fill="none">
+    <path d="M418 455 C 455 375, 580 355, 668 410" stroke-width="24" stroke-opacity="0.92"/>
+    <path d="M430 518 C 505 450, 625 452, 725 495" stroke-width="23" stroke-opacity="0.88"/>
+    <path d="M462 575 C 538 528, 635 538, 704 565" stroke-width="21" stroke-opacity="0.82"/>
+    <path d="M452 412 C 512 430, 565 482, 646 462" stroke-width="20" stroke-opacity="0.86"/>
+  </g>
+
+  <!-- Soft golden scrambled egg ribbons -->
+  <g fill="#E6B65C" fill-opacity="0.88">
+    <ellipse cx="515" cy="432" rx="48" ry="24" transform="rotate(-18 515 432)"/>
+    <ellipse cx="648" cy="472" rx="54" ry="26" transform="rotate(14 648 472)"/>
+    <ellipse cx="555" cy="540" rx="44" ry="20" transform="rotate(-8 555 540)"/>
+    <ellipse cx="628" cy="392" rx="36" ry="18" transform="rotate(24 628 392)"/>
+  </g>
+
+  <!-- Soft tomato wedges -->
+  <g fill="#C94B2B" fill-opacity="0.92">
+    <path d="M462 496 C 482 468, 526 472, 535 504 C 506 520, 474 516, 462 496 Z"/>
+    <path d="M625 524 C 652 504, 690 512, 695 542 C 668 556, 638 548, 625 524 Z"/>
+    <path d="M558 358 C 584 342, 618 352, 620 378 C 594 388, 568 380, 558 358 Z"/>
+  </g>
+
+  <!-- Scallion rings -->
+  <g stroke="#7A8B74" stroke-width="5" fill="none" opacity="0.95">
+    <circle cx="576" cy="462" r="9"/>
+    <circle cx="602" cy="446" r="8"/>
+    <circle cx="550" cy="482" r="8"/>
+    <circle cx="614" cy="485" r="7"/>
+    <circle cx="585" cy="422" r="7"/>
+  </g>
+
+  <!-- Gentle dusk steam wisps -->
+  <g filter="url(#steamBlur)" stroke="#F4EDE4" stroke-opacity="0.16" stroke-width="18" stroke-linecap="round" fill="none">
+    <path d="M510 310 C 485 245, 535 190, 505 125"/>
+    <path d="M600 295 C 625 225, 578 168, 610 105"/>
+    <path d="M675 330 C 698 272, 665 222, 688 175"/>
+  </g>
+</svg>

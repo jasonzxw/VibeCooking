@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <defs>
+    <radialGradient id="donBg" cx="30%" cy="22%" r="72%">
+      <stop offset="0%" stop-color="#3B2B20"/>
+      <stop offset="56%" stop-color="#1D1815"/>
+      <stop offset="100%" stop-color="#120F0D"/>
+    </radialGradient>
+    <radialGradient id="donBowl" cx="36%" cy="30%" r="68%">
+      <stop offset="0%" stop-color="#3A322C"/>
+      <stop offset="100%" stop-color="#1A1613"/>
+    </radialGradient>
+    <radialGradient id="eggGloss" cx="44%" cy="40%" r="58%">
+      <stop offset="0%" stop-color="#E7B960"/>
+      <stop offset="58%" stop-color="#C88B38"/>
+      <stop offset="100%" stop-color="#7B481B"/>
+    </radialGradient>
+    <filter id="donShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="16" dy="26" stdDeviation="24" flood-color="#070504" flood-opacity="0.72"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="900" fill="url(#donBg)"/>
+  <g stroke="#F4EDE4" stroke-opacity="0.035" stroke-width="1.5">
+    <path d="M0 190 Q 450 176 1200 202"/>
+    <path d="M0 440 Q 540 454 1200 432"/>
+    <path d="M0 710 Q 500 698 1200 720"/>
+  </g>
+  <path d="M-20 640 L 280 590 L 360 920 L -20 920 Z" fill="#2A2420" stroke="#F4EDE4" stroke-opacity="0.07"/>
+  <g opacity="0.9">
+    <rect x="880" y="612" width="62" height="16" rx="8" fill="#322B25" stroke="#F4EDE4" stroke-opacity="0.08"/>
+    <path d="M852 224 L 916 734" stroke="#7A5B43" stroke-width="9" stroke-linecap="round"/>
+    <path d="M884 220 L 948 730" stroke="#684D38" stroke-width="9" stroke-linecap="round"/>
+  </g>
+  <g filter="url(#donShadow)">
+    <circle cx="585" cy="462" r="264" fill="url(#donBowl)" stroke="#F4EDE4" stroke-opacity="0.12" stroke-width="2"/>
+    <circle cx="585" cy="462" r="236" fill="#EFE7DA"/>
+    <circle cx="585" cy="462" r="218" fill="url(#eggGloss)"/>
+  </g>
+  <!-- Soft egg clouds -->
+  <g fill="#F4D896" fill-opacity="0.65">
+    <ellipse cx="520" cy="410" rx="76" ry="38" transform="rotate(-14 520 410)"/>
+    <ellipse cx="646" cy="468" rx="82" ry="40" transform="rotate(12 646 468)"/>
+    <ellipse cx="556" cy="536" rx="68" ry="34" transform="rotate(-8 556 536)"/>
+  </g>
+  <!-- Caramelized amber onion ribbons -->
+  <g stroke="#9B5220" stroke-width="11" stroke-linecap="round" fill="none" opacity="0.82">
+    <path d="M446 458 C 490 426, 558 432, 608 468"/>
+    <path d="M518 378 C 575 372, 636 402, 682 442"/>
+    <path d="M472 526 C 538 498, 616 508, 676 544"/>
+    <path d="M582 414 C 632 428, 676 468, 704 510"/>
+  </g>
+  <!-- Scallion rings -->
+  <g stroke="#7A8B74" stroke-width="5" fill="none">
+    <circle cx="576" cy="456" r="9"/>
+    <circle cx="604" cy="442" r="8"/>
+    <circle cx="552" cy="476" r="8"/>
+    <circle cx="614" cy="482" r="7"/>
+    <circle cx="584" cy="418" r="7"/>
+  </g>
+</svg>

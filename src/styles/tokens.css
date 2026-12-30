@@ -1,0 +1,41 @@
+:root {
+  /* Frozen Warm Editorial Dusk palette (WCAG verified) */
+  --bg-base: #171412;
+  --bg-elevated: #241f1b;
+  --bg-elevated-hover: #2c2621;
+  --bg-subtle: rgba(244, 237, 228, 0.04);
+
+  --border-subtle: rgba(244, 237, 228, 0.08);
+  --border-strong: rgba(244, 237, 228, 0.16);
+
+  /* 15.79:1 on #171412 */
+  --text-primary: #f4ede4;
+  /* 6.07:1 on #241f1b */
+  --text-secondary: #a89c8e;
+  --text-muted: #7f7469;
+
+  /* Accent: #D97742 MUST pair with dark ink #171412 (5.82:1) */
+  --accent: #d97742;
+  --accent-hover: #e38653;
+  --accent-soft: rgba(217, 119, 66, 0.14);
+  --accent-ink: #171412;
+
+  --sage: #7a8b74;
+  --sage-soft: rgba(122, 139, 116, 0.16);
+
+  --font-serif: "Songti SC", "STSong", "Noto Serif SC", "Source Han Serif SC", "Hiragino Mincho ProN", Georgia, serif;
+  --font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+  --font-mono: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, monospace;
+
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+
+  --motion-fast: 180ms;
+  --motion-base: 260ms;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+
+  --content-max: 720px;
+  --cook-max: 680px;
+}
